@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Rich 👋
+Entry-level Cloud Security focused on AWS security engineering: IAM, network segmentation, centralized logging, detection, and Terraform.
 
-<!--
-**thunninisec/thunninisec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+- AWS: IAM, Organizations, VPC, CloudTrail, Config, GuardDuty, S3, EC2, RDS
+- IaC: Terraform
+- Security: least privilege, logging/monitoring, vulnerability scanning, incident runbooks
 
-Here are some ideas to get you started:
+## Portfolio Projects (start here)
+1) Secure AWS Landing Zone (Terraform) – link
+2) Centralized Logging + Detection Pipeline – link
+3) VPC Segmentation + Secure App Deployment – link
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- LinkedIn: ...
+- Email: thunninisec@gmail.com
+
